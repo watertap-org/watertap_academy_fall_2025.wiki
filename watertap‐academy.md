@@ -64,7 +64,7 @@ Run the following commands to navigate to the watertap folder and install WaterT
 cd watertap_academy_fall_2025/watertap
 pip install --editable ".[notebooks]"
 ```
-![Install Dependencies](https://github.com/user-attachments/assets/29eb677b-9a4b-45dd-b171-4151c176d22a")
+![Install Dependencies](https://github.com/user-attachments/assets/ad1bb3dc-f039-4f2a-b74b-79806fe6f69d")
 
 ### 8. Installing the IDAES solvers
 
@@ -81,7 +81,7 @@ idaes get-extensions --verbose
 Run the following command to configure Jupyter to recognize the current WaterTAP environment:
 
 ```
-python -m ipykernel install --user --name watertap-workshop
+python -m ipykernel install --user --name watertap-academy
 ```
 
 ### 10. Setting a password for Jupyter
