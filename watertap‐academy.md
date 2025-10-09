@@ -64,7 +64,7 @@ Run the following commands to navigate to the watertap folder and install WaterT
 cd watertap_academy_fall_2025/watertap
 pip install --editable ".[notebooks]"
 ```
-![Install Dependencies](https://github.com/user-attachments/assets/ad1bb3dc-f039-4f2a-b74b-79806fe6f69d")
+![Install Dependencies](https://github.com/user-attachments/assets/f2c50b1f-6268-4cf5-a811-7af1ef2216a)
 
 ### 8. Installing the IDAES solvers
 
