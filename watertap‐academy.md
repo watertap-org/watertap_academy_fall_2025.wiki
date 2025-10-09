@@ -14,53 +14,54 @@ Run the downloaded installer to start the guided installation process. When prom
 
 ### 2. Opening a terminal window
 
-Open a terminal window by searching for and running the "Anaconda Prompt (Miniconda3)" program.
+Open a terminal window by searching for and running the "Miniforge Prompt" program.
 
-![Screenshot 2024-05-18 045849](https://github.com/watertap-org/watertap/assets/48035537/e7a6e49a-11ac-4045-8661-bb41b770b2d4)
+![Miniforge](https://github.com/user-attachments/assets/2672f854-cb62-40a2-82f9-5a70e3b7040c)
 
 ### 3. Create the Conda environment
 
 At the terminal prompt, run the following command to create the Conda environment that will be used for the tutorial:
 
 ```sh
-conda create --yes --name watertap-workshop -c conda-forge python=3.11 git
+conda create --yes --name watertap-academy -c conda-forge python=3.11 git
 ```
 
 ![Create Environment](https://github.com/user-attachments/assets/299d133e-ab42-4fd9-91f1-abd0f5d9df75)
 
 ### 4. Activating the Conda environment
 
-Run the following command to activate the newly created `watertap-workshop` environment:
+Run the following command to activate the newly created `watertap-academy` environment:
 
 ```
-conda activate watertap-workshop
+conda activate watertap-academy
 ```
 
 The name of the active environment should be shown at the bottom left before the prompt:
 
-![Activate Environment with Highlight](https://github.com/user-attachments/assets/f8bd6ba2-a4ab-49fe-8c0b-dd28d436df51)
+![Activate Environment](https://github.com/user-attachments/assets/4380010c-f55e-4a08-b067-ca7928d0efbc)
 
 > [!IMPORTANT]
 > The environment will need to be reactivated every time you need to open another terminal window.
 
 ### 5. Cloning (downloading) the WaterTAP repository locally
 
-Download ("clone") the WaterTAP repository from GitHub by running the following commands:
+Download ("clone") the WaterTAP Academy repository from GitHub by running the following commands:
     
 ```
-git clone https://github.com/watertap-org/watertap
-cd watertap
+git clone https://github.com/watertap-org/watertap_academy_fall_2025
 ```
 
-![Clone Repo](https://github.com/user-attachments/assets/d59152dd-a243-4d1e-ab4b-611e8482e292)
+![Git Clone](https://github.com/user-attachments/assets/324ff418-3443-418c-9a78-d2d4a3995343)
 
 ### 6. Installing the WaterTAP Python package and dependencies
 
-Run the following command to install WaterTAP plus the dependencies needed to run the Jupyter notebook tutorials:
+Run the following commands to navigate to the watertap folder and install WaterTAP plus the dependencies needed to run the Jupyter notebook tutorials:
 
 ```
+cd watertap_academy_fall_2025/watertap
 pip install --editable ".[notebooks]"
 ```
+![Install Dependencies](https://github.com/user-attachments/assets/29eb677b-9a4b-45dd-b171-4151c176d22a")
 
 ### 7. Installing the IDAES solvers
 
@@ -70,7 +71,7 @@ Run the following command to install the IDAES solvers:
 idaes get-extensions --verbose
 ```
 
-![IDAES Solvers](https://github.com/user-attachments/assets/73a2d53b-ef23-43f1-9115-892e900b583b)
+![IDAES Get Extensions](https://github.com/user-attachments/assets/1334c766-10e4-40d1-8630-7f9b081f55cf)
 
 ### 8. Registering the WaterTAP Conda environment with Jupyter
 
@@ -99,24 +100,24 @@ Run the following command to start the Jupyter server from the current directory
 jupyter lab tutorials\introduction.ipynb
 ```
 
-![Set Password and Launch](https://github.com/user-attachments/assets/84527ad3-e237-4f21-bc23-46338e07c073)
+![Jupyter Password](https://github.com/user-attachments/assets/da14ec95-48b3-4b09-9dad-2cba59c1a7d1)
 
 Depending on your system, a browser window should open up, showing a password prompt. Enter the password chosen in the previous step. After confirming, the Jupyter Lab interface should be shown.
 
 ### 11. Selecting the WaterTAP kernel to use to run the notebook
 
-In the "Select Kernel" pop-up menu, select the `watertap-workshop` entry (which corresponds to the registration command in Step 8).
+In the "Select Kernel" pop-up menu, select the `watertap-academy` entry (which corresponds to the registration command in Step 8).
 
-![Set Kernel](https://github.com/user-attachments/assets/5a350703-023c-4a59-a192-65cc236e8eea)
+![Select Kernel](https://github.com/user-attachments/assets/442ce4b2-08a7-448e-bc0c-cf384b5c180)
 
 > [!IMPORTANT]
-> You might have to repeat this selection and/or ensure that the `watertap-workshop` kernel is being used when launching (opening) other notebooks.
+> You might have to repeat this selection and/or ensure that the `watertap-academy` kernel is being used when launching (opening) other notebooks.
 
 ### 12. Testing the installation
 
 As a way to quickly test if the installation process above was successful, you can run the `introduction.ipynb` notebook automatically (i.e. not interactively). To do so, select `Kernel > Restart Kernel and Run All Cells` from the menu bar.
 
-![Restart and Run](https://github.com/user-attachments/assets/a8c2b24d-cff8-4711-b870-2ddb72a1c169)
+![Restart Kernel](https://github.com/user-attachments/assets/cab8297e-72ea-4f45-9e69-399a27bcf277)
 
 - The notebook should take a few minutes to finish running
 - While running, the kernel indicator near the top-right corner will become "busy" (solid gray circle); when finished, it will switch back to the "idle" state (white with gray border)
