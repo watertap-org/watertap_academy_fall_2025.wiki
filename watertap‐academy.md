@@ -29,7 +29,7 @@ At the terminal prompt, run the following command to create the Conda environmen
 conda create --yes --name watertap-academy -c conda-forge python=3.11 git
 ```
 
-![Create Environment](https://github.com/user-attachments/assets/299d133e-ab42-4fd9-91f1-abd0f5d9df75)
+![Conda Environment](https://github.com/user-attachments/assets/4b251ecc-596d-4398-8f20-547c2f517c3e)
 
 ### 5. Activating the Conda environment
 
