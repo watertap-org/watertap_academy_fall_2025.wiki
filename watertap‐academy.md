@@ -111,7 +111,7 @@ Depending on your system, a browser window should open up, showing a password pr
 
 In the "Select Kernel" pop-up menu, select the `watertap-academy` entry (which corresponds to the registration command in Step 8).
 
-![Select Kernel](https://github.com/user-attachments/assets/442ce4b2-08a7-448e-bc0c-cf384b5c180)
+![Select Kernel](https://github.com/user-attachments/assets/5c060bbf-fdef-4a9a-aff4-7b5634ebc499)
 
 > [!IMPORTANT]
 > You might have to repeat this selection and/or ensure that the `watertap-academy` kernel is being used when launching (opening) other notebooks.
