@@ -1,4 +1,4 @@
-# WaterTAP Tutorial Installation Guide
+# WaterTAP Academy Installation Guide
 
 ## Getting Started
 
