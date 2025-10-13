@@ -117,7 +117,7 @@ In the "Select Kernel" pop-up menu, select the `watertap-academy` entry (which c
 ![Select Kernel](https://github.com/user-attachments/assets/5c060bbf-fdef-4a9a-aff4-7b5634ebc499)
 
 > [!IMPORTANT]
-> You might have to repeat this selection and/or ensure that the `watertap-academy` kernel is being used when launching (opening) other notebooks.
+> You might have to repeat this selection and/or ensure that the `watertap-academy` kernel is being used when launching (opening) other notebooks. The current kernel selection can be seen in the top-right corner of the notebook page.
 
 ### 13. Testing the installation
 
