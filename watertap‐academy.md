@@ -123,7 +123,7 @@ In the "Select Kernel" pop-up menu, select the `watertap-academy` entry (which c
 
 As a way to quickly test if the installation process above was successful, you can run the `introduction.ipynb` notebook automatically (i.e. not interactively). To do so, select `Kernel > Restart Kernel and Run All Cells` from the menu bar.
 
-![Restart Kernel](https://github.com/user-attachments/assets/cab8297e-72ea-4f45-9e69-399a27bcf277)
+![Restart Kernel](https://github.com/user-attachments/assets/280b4c6d-f9c2-4818-91ee-f0f618a94fc6)
 
 - The notebook should take a few minutes to finish running
 - While running, the kernel indicator near the top-right corner will become "busy" (solid gray circle); when finished, it will switch back to the "idle" state (white with gray border)
