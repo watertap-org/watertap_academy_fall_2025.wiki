@@ -48,12 +48,14 @@ The name of the active environment should be shown at the bottom left before the
 
 ### 6. Cloning (downloading) the WaterTAP repository locally
 
-Download ("clone") the WaterTAP Academy repository from GitHub by running the following command. By default, this clone will create a folder
-within Users/your_username, so if you want to clone WaterTAP to a different location, you must navigate to that directory before this step.
+Download ("clone") the WaterTAP Academy repository from GitHub by running the following command:
     
 ```
 git clone https://github.com/watertap-org/watertap_academy_fall_2025
 ```
+
+> [!Note]
+> By default, this clone will create a folder within Users/your_username, so if you want to clone WaterTAP to a different location, you must navigate to that directory before this step.
 
 ![Git Clone](https://github.com/user-attachments/assets/324ff418-3443-418c-9a78-d2d4a3995343)
 
