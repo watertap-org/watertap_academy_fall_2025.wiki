@@ -12,9 +12,6 @@ Download Miniforge for your system from this [website](https://conda-forge.org/d
 ![Miniforge Download](https://github.com/user-attachments/assets/83b467f9-c2d6-499f-97ce-1cf00e31d32e)
 
 Run the downloaded installer to start the guided installation process. When prompted to choose options, it is OK to use the default (i.e. already selected) value(s).
-
-> [!NOTE - MacOS]
-> MacOS users should download Miniforge and run `bash Miniforge3-Darwin-arm64.sh` after navigating to the directory Miniforge was downloaded in.
   
 ![Miniforge Install](https://github.com/user-attachments/assets/f021af65-4cc0-429f-a8a7-b05987dbaca6)
 
