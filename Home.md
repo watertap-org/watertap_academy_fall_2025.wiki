@@ -3,6 +3,7 @@
 This guide will step through the processes to get started with the WaterTAP Academy. Accessing the content for the WaterTAP Academy will require that you have the following:
 
 1. An Integrated Development Environment (IDE) to write and run Python code
+- We will be using Microsoft's [VSCode](https://code.visualstudio.com/) but other IDEs are available.
 2. A GitHub account
 3. Python and WaterTAP installed on your local machine
 
@@ -26,6 +27,9 @@ Click the icon with four squares <img width="55" height="50" alt="Screenshot 202
 ### 3. Install extensions
 
 We will need both the Python and GitHub extensions. Follow the instructions [here](https://code.visualstudio.com/docs/getstarted/extensions) to find and install the Python and GitHub extensions.
+
+> [!Note]
+> if you want to run Jupyter notebooks directly in VSCode, you will need to also install the Jupyter extension.
 
 ## Creating a personal GitHub account
 
