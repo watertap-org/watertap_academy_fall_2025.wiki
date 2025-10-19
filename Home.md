@@ -62,7 +62,7 @@ Open a terminal window by searching for and running the "Miniforge Prompt" progr
 
 ![Miniforge](https://github.com/user-attachments/assets/2672f854-cb62-40a2-82f9-5a70e3b7040c)
 
-### 4. Create the Conda environment
+### 4. Creating the Conda environment
 
 At the terminal prompt, run the following command to create the Conda environment that will be used for the tutorial:
 
