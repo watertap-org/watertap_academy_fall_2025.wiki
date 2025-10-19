@@ -47,6 +47,15 @@ Run the downloaded installer to start the guided installation process. When prom
   
 ![Miniforge Install](https://github.com/user-attachments/assets/f021af65-4cc0-429f-a8a7-b05987dbaca6)
 
+### 2. Forking the WaterTAP Academy repository
+This creates a copy of the repository attached to your GitHub account that you can modify for your own work without affecting the original repository (referred to as "main"). If you want to add your contributions to main, you would submit a pull request, which, after going through a review process, would "pull" your changes into main.
+
+![Fork Part 1](https://github.com/user-attachments/assets/e8ac9289-9d59-4b47-8a39-b3b5063a3809)
+
+By default, your fork will have the same name as the repository: "watertap_academy_fall_2025". To help distinguish your fork from main, rename it to "myfork-watertap_academy_fall_2025", and then hit "Create fork".
+
+![Fork Part 2](https://github.com/user-attachments/assets/bdc1b7fe-6a6d-4a1d-9b5a-a6e7e1e67808)
+
 ### 2. Opening a terminal window
 
 Open a terminal window by searching for and running the "Miniforge Prompt" program. Alternatively, the terminal window can be opened directly in VSCode.
