@@ -48,7 +48,7 @@ Run the downloaded installer to start the guided installation process. When prom
 ![Miniforge Install](https://github.com/user-attachments/assets/f021af65-4cc0-429f-a8a7-b05987dbaca6)
 
 ### 2. Forking the WaterTAP Academy repository
-This creates a copy of the [repository](https://github.com/watertap-org/watertap_academy_fall_2025) attached to your GitHub account that you can modify for your own work without affecting the original repository (referred to as "main"). To add your contributions to main, you would submit a pull request, which, after going through a review process, would "pull" your changes into main.
+This creates a copy of the [WaterTAP Academy Repository](https://github.com/watertap-org/watertap_academy_fall_2025) attached to your GitHub account that you can modify for your own work without affecting the original repository (referred to as "main"). To add your contributions to main, you would submit a pull request, which, after going through a review process, would "pull" your changes into main.
 
 ![Fork Part 1](https://github.com/user-attachments/assets/e8ac9289-9d59-4b47-8a39-b3b5063a3809)
 
@@ -111,10 +111,14 @@ git remote -v
 ![Git Remote Add](https://github.com/user-attachments/assets/549020f2-ca35-433e-87b3-e44ef24b7882)
 
 ### 8. Forking the WaterTAP repository
-Create a personal copy of the WaterTAP repository
+Up to this point, we have set up the WaterTAP Academy repository locally, which will house all of the course material. We will now repeat these steps to set up the WaterTAP repository locally, which will house the core codebase. We'll start by creating a fork of the WaterTAP repository. 
+
+Create a personal copy of the [WaterTAP repository](https://github.com/watertap-org/watertap). Once again, rename your fork from "watertap" to "myfork-watertap" to help distinguish it from the main repository.
+
+![Fork WaterTAP](https://github.com/user-attachments/assets/ffdeea22-7f10-418a-8b39-b62569103ee0)
 
 ### 9. Cloning the WaterTAP repository locally
-Up to this point, we have set up the WaterTAP Academy repository locally, which will house all of the course material. We will now repeat these steps to set up the WaterTAP repository locally, which will house the core codebase. We'll start by navigating out of the WaterTAP Academy directory and then clone the WaterTAP repository from GitHub.
+In the terminal, navigate out of the WaterTAP Academy directory and then clone the WaterTAP repository from GitHub.
 
 > [!Note]
 > By default, this clone will create a folder within Users/your_username, so if you want to clone WaterTAP Academy to a different location (such as a folder for WaterTAP Academy), you must navigate to that directory during this step.
@@ -125,7 +129,12 @@ git clone https://github.com/watertap-org/watertap
 ```
 ![Clone WaterTAP](https://github.com/user-attachments/assets/7723d1db-06c2-493d-9e22-013a1148324c)
 
-### 8. Installing the WaterTAP Python package and dependencies
+### 10. Creating a remote pointing to your fork of WaterTAP
+Navigate to the WaterTAP directory, and create a remote to your fork - remember to "YourGitHubUsername" with your actual GitHub username. As a sanity check, ensure that you see "origin" and "myfork-watertap when running the following cell:
+
+![Clone WaterTAP Fork](https://github.com/user-attachments/assets/b6d12993-5b75-4e38-9e77-d42b56571e04)
+
+### 10. Installing the WaterTAP Python package and dependencies
 
 Run the following commands to navigate to the watertap folder and install WaterTAP plus the dependencies needed to run the Jupyter notebook tutorials:
 
