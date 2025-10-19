@@ -132,19 +132,25 @@ git clone https://github.com/watertap-org/watertap
 ### 10. Creating a remote pointing to your fork of WaterTAP
 Navigate to the WaterTAP directory, and create a remote to your fork - remember to "YourGitHubUsername" with your actual GitHub username. As a sanity check, ensure that you see "origin" and "myfork-watertap when running the following cell:
 
+```
+cd watertap
+git remote add myfork-watertap https://github.com/YourGitHubUsername/myfork-watertap
+git remote -v
+```
+
 ![Clone WaterTAP Fork](https://github.com/user-attachments/assets/b6d12993-5b75-4e38-9e77-d42b56571e04)
 
-### 10. Installing the WaterTAP Python package and dependencies
+### 11. Installing the WaterTAP Python package and dependencies
 
-Run the following commands to navigate to the watertap folder and install WaterTAP plus the dependencies needed to run the Jupyter notebook tutorials:
+Run the following command install WaterTAP plus the dependencies needed to run the Jupyter notebook tutorials:
 
 ```
-cd watertap_academy_fall_2025/watertap
 pip install --editable ".[notebooks]"
 ```
-![Install Dependencies](https://github.com/user-attachments/assets/3b8765c6-8baa-40a1-a90d-29347d0ac490)
+![Install Dependencies](https://github.com/user-attachments/assets/a4235b56-6acd-4383-a2a2-2781f1e77264)
 
-### 7. Installing the IDAES solvers
+
+### 12. Installing the IDAES solvers
 
 Run the following command to install the IDAES solvers:
 
@@ -152,9 +158,9 @@ Run the following command to install the IDAES solvers:
 idaes get-extensions --verbose
 ```
 
-![IDAES Get Extensions](https://github.com/user-attachments/assets/1334c766-10e4-40d1-8630-7f9b081f55cf)
+![Install Solver](https://github.com/user-attachments/assets/a9e0fbd8-e7e2-4d8f-8d1c-160f6248efd3)
 
-### 8. Registering the WaterTAP Conda environment with Jupyter
+### 13. Registering the WaterTAP Conda environment with Jupyter
 
 Run the following command to configure Jupyter to recognize the current WaterTAP environment:
 
@@ -162,7 +168,7 @@ Run the following command to configure Jupyter to recognize the current WaterTAP
 python -m ipykernel install --user --name watertap-academy
 ```
 
-### 9. Setting a password for Jupyter
+### 14. Setting a password for Jupyter
 
 Run the following command to set a password for the Jupyter server:
 
@@ -173,7 +179,7 @@ jupyter server password
 The password doesn't need to be highly secure, since the Jupyter server runs entirely on your local machine, cannot be accessed from the network, and will only be active for the duration of this tutorial.
 
 
-### 10. Starting the Jupyter server
+### 15. Starting the Jupyter server
 
 Run the following command to start the Jupyter server from the current directory, specifying the introductory tutorial as the starting notebook:
     
@@ -181,11 +187,11 @@ Run the following command to start the Jupyter server from the current directory
 jupyter lab tutorials\introduction.ipynb
 ```
 
-![Jupyter Password](https://github.com/user-attachments/assets/da14ec95-48b3-4b09-9dad-2cba59c1a7d1)
+![Jupyter Password](https://github.com/user-attachments/assets/e0f37510-c348-4d0b-9f53-4f5d90ac8860)
 
-Depending on your system, a browser window should open up, showing a password prompt. Enter the password chosen in the previous step. After confirming, the Jupyter Lab interface should be shown.
+Depending on your system, a browser window should open up, showing a password prompt. Enter the password chosen in the previous step. After confirming, the Jupyter Lab interface should be shown. Alternatively, Jupyter Lab can be opened inside of VSCode by navigating to the file directory.
 
-### 11. Selecting the WaterTAP kernel to use to run the notebook
+### 16. Selecting the WaterTAP kernel to use to run the notebook
 
 In the "Select Kernel" pop-up menu, select the `watertap-academy` entry (which corresponds to the registration command in Step 8).
 
@@ -194,7 +200,7 @@ In the "Select Kernel" pop-up menu, select the `watertap-academy` entry (which c
 > [!NOTE]
 > You might have to repeat this selection and/or ensure that the `watertap-academy` kernel is being used when launching (opening) other notebooks. The current kernel selection can be seen in the top-right corner of the notebook page.
 
-### 12. Testing the installation
+### 17. Testing the installation
 
 As a way to quickly test if the installation process above was successful, you can run the `introduction.ipynb` notebook automatically (i.e. not interactively). To do so, select `Kernel > Restart Kernel and Run All Cells` from the menu bar.
 
