@@ -33,7 +33,7 @@ We will need both the Python and GitHub extensions. Follow the instructions [her
 
 ## Creating a personal GitHub account
 
-While a GitHub account is not necessary to download or use WaterTAP, it is necessary to interact with issues, pull requests, and discussion boards. Visit the [GitHub documentation page](https://docs.github.com/en/get-started/start-your-journey/creating-an-account-on-github) for more information on GitHub accounts or other features.
+While a GitHub account is not necessary to download or use WaterTAP, it is necessary to interact with issues, pull requests, and discussion boards. Visit the [GitHub documentation page](https://docs.github.com/en/get-started/start-your-journey/creating-an-account-on-github) for more information on GitHub accounts or GitHub features.
 
 ## Installing Python and WaterTAP
 
