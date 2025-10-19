@@ -49,7 +49,7 @@ Run the downloaded installer to start the guided installation process. When prom
 
 ### 2. Opening a terminal window
 
-Open a terminal window by searching for and running the "Miniforge Prompt" program.
+Open a terminal window by searching for and running the "Miniforge Prompt" program. Alternatively, the terminal window can be opened directly in VSCode.
 
 ![Miniforge](https://github.com/user-attachments/assets/2672f854-cb62-40a2-82f9-5a70e3b7040c)
 
