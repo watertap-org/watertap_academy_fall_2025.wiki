@@ -48,7 +48,7 @@ Run the downloaded installer to start the guided installation process. When prom
 ![Miniforge Install](https://github.com/user-attachments/assets/f021af65-4cc0-429f-a8a7-b05987dbaca6)
 
 ### 2. Forking the WaterTAP Academy repository
-This creates a copy of the repository attached to your GitHub account that you can modify for your own work without affecting the original repository (referred to as "main"). If you want to add your contributions to main, you would submit a pull request, which, after going through a review process, would "pull" your changes into main.
+This creates a copy of the repository attached to your GitHub account that you can modify for your own work without affecting the original repository (referred to as "main"). To add your contributions to main, you would submit a pull request, which, after going through a review process, would "pull" your changes into main.
 
 ![Fork Part 1](https://github.com/user-attachments/assets/e8ac9289-9d59-4b47-8a39-b3b5063a3809)
 
@@ -56,13 +56,13 @@ By default, your fork will have the same name as the repository: "watertap_acade
 
 ![Fork Part 2](https://github.com/user-attachments/assets/bdc1b7fe-6a6d-4a1d-9b5a-a6e7e1e67808)
 
-### 2. Opening a terminal window
+### 3. Opening a terminal window
 
 Open a terminal window by searching for and running the "Miniforge Prompt" program. Alternatively, the terminal window can be opened directly in VSCode.
 
 ![Miniforge](https://github.com/user-attachments/assets/2672f854-cb62-40a2-82f9-5a70e3b7040c)
 
-### 3. Create the Conda environment
+### 4. Create the Conda environment
 
 At the terminal prompt, run the following command to create the Conda environment that will be used for the tutorial:
 
@@ -72,7 +72,7 @@ conda create --yes --name watertap-academy -c conda-forge python=3.11 git
 
 ![Conda Environment](https://github.com/user-attachments/assets/4b251ecc-596d-4398-8f20-547c2f517c3e)
 
-### 4. Activating the Conda environment
+### 5. Activating the Conda environment
 
 Run the following command to activate the newly created `watertap-academy` environment:
 
@@ -87,7 +87,7 @@ The name of the active environment should be shown at the bottom left before the
 > [!NOTE]
 > The environment will need to be reactivated every time you need to open another terminal window.
 
-### 5. Cloning (downloading) the WaterTAP repository locally
+### 6. Cloning (downloading) the WaterTAP repository locally
 
 Download ("clone") the WaterTAP Academy repository from GitHub by running the following command:
     
@@ -100,7 +100,10 @@ git clone https://github.com/watertap-org/watertap_academy_fall_2025
 
 ![Git Clone](https://github.com/user-attachments/assets/324ff418-3443-418c-9a78-d2d4a3995343)
 
-### 6. Installing the WaterTAP Python package and dependencies
+### 7. Cloning your fork of the WaterTAP repository locally
+Clone your fork, and, as a sanity check, check the names of your remotes to ensure you have one for main and another for your personalized fork.
+
+### 7. Installing the WaterTAP Python package and dependencies
 
 Run the following commands to navigate to the watertap folder and install WaterTAP plus the dependencies needed to run the Jupyter notebook tutorials:
 
