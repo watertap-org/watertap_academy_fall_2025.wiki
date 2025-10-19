@@ -187,7 +187,7 @@ Run the following command to start the Jupyter server from the current directory
 jupyter lab tutorials\introduction.ipynb
 ```
 
-![Jupyter Password](https://github.com/user-attachments/assets/e0f37510-c348-4d0b-9f53-4f5d90ac8860)
+![Jupyter Password](https://github.com/user-attachments/assets/0d7abd3c-5618-487f-881f-55ca5b26f06e)
 
 Depending on your system, a browser window should open up, showing a password prompt. Enter the password chosen in the previous step. After confirming, the Jupyter Lab interface should be shown. Alternatively, Jupyter Lab can be opened inside of VSCode by navigating to the file directory.
 
