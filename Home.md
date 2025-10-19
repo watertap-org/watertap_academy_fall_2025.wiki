@@ -87,7 +87,7 @@ The name of the active environment should be shown at the bottom left before the
 > [!NOTE]
 > The environment will need to be reactivated every time you need to open another terminal window.
 
-### 6. Cloning (downloading) the WaterTAP repository locally
+### 6. Cloning (downloading) the WaterTAP Academy repository locally
 
 Download ("clone") the WaterTAP Academy repository from GitHub by running the following command:
     
@@ -100,10 +100,17 @@ git clone https://github.com/watertap-org/watertap_academy_fall_2025
 
 ![Git Clone](https://github.com/user-attachments/assets/324ff418-3443-418c-9a78-d2d4a3995343)
 
-### 7. Cloning your fork of the WaterTAP repository locally
-Clone your fork, and, as a sanity check, check the names of your remotes to ensure you have one for main and another for your personalized fork.
+### 7. Creating a remote pointing to your fork of the WaterTAP Academy repository
+Create a remote (pointer) to your fork of the WaterTAP Academy repo - make sure to replace "YourGitHubUsername" with your actual GitHub username. As a sanity check, ensure that you see "origin" and "myfork-watertap_academy_fall_2025 when running the following cell:
 
-### 7. Installing the WaterTAP Python package and dependencies
+```
+cd watertap_academy_fall_2025
+git remote add myfork-watertap_academy_fall_2025 https://github.com/YourGitHubUsername/myfork-watertap_academy_fall_2025
+git remote -v
+```
+![Git Remote Add](https://github.com/user-attachments/assets/549020f2-ca35-433e-87b3-e44ef24b7882)
+
+### 8. Installing the WaterTAP Python package and dependencies
 
 Run the following commands to navigate to the watertap folder and install WaterTAP plus the dependencies needed to run the Jupyter notebook tutorials:
 
