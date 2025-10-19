@@ -138,7 +138,7 @@ git remote add myfork-watertap https://github.com/YourGitHubUsername/myfork-wate
 git remote -v
 ```
 
-![Fork WaterTAP](https://github.com/user-attachments/assets/40f35abe-4c9d-44f5-bcd2-4df83fde8ef6)
+![Clone WaterTAP Fork](https://github.com/user-attachments/assets/a6393101-2da6-4671-a0f7-b012989467f3)
 
 ### 11. Installing the WaterTAP Python package and dependencies
 
