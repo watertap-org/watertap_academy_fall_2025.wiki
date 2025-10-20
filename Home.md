@@ -26,10 +26,7 @@ Click the icon with four squares <img width="55" height="50" alt="Screenshot 202
 
 ### 3. Install extensions
 
-We will need both the Python and GitHub extensions. Follow the instructions [here](https://code.visualstudio.com/docs/getstarted/extensions) to find and install the Python and GitHub extensions.
-
-> [!Note]
-> If you want to run Jupyter notebooks directly in VSCode, you will need to also install the Jupyter extension.
+We will need both the Python and GitHub extensions. Follow the instructions [here](https://code.visualstudio.com/docs/getstarted/extensions) to find and install the Python, GitHub, and Jupyter extensions.
 
 ## Creating a personal GitHub account
 
