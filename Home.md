@@ -130,10 +130,10 @@ Navigate to the WaterTAP Academy directory, and create a remote (pointer) to you
 
 ```
 cd watertap_academy_fall_2025
-git remote add myfork-watertap_academy_fall_2025 https://github.com/YourGitHubUsername/myfork-watertap_academy_fall_2025
+git remote add myfork-wta-2025 https://github.com/YourGitHubUsername/myfork-watertap_academy_fall_2025
 git remote -v
 ```
-![Git Remote Add](https://github.com/user-attachments/assets/549020f2-ca35-433e-87b3-e44ef24b7882)
+![Git Remote Add](https://github.com/user-attachments/assets/79ec1dad-431d-4783-98e6-e0ee9c2f14f4)
 
 ### 8. Forking the WaterTAP repository
 Up to this point, we have set up the WaterTAP Academy repository locally, which will house all of the course material. We will now repeat these steps to set up the WaterTAP repository locally, which will house the core codebase. We'll start by creating a fork of the WaterTAP repository. 
