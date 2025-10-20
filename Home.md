@@ -45,7 +45,7 @@ Run the downloaded installer to start the guided installation process. When prom
 ![Miniforge Install](https://github.com/user-attachments/assets/f021af65-4cc0-429f-a8a7-b05987dbaca6)
 
 ### 2. Forking the WaterTAP Academy repository
-This creates a copy of the [WaterTAP Academy Repository](https://github.com/watertap-org/watertap_academy_fall_2025) attached to your GitHub account that you can modify for your own work without affecting the original repository (referred to as "main"). To add your contributions to main, you would submit a pull request, which, after going through a review process, would "pull" your changes into main.
+This creates a copy of the [WaterTAP Academy Repository](https://github.com/watertap-org/watertap_academy_fall_2025) attached to your GitHub account that you can later modify for your own work without affecting the original repository (referred to as "main"). Later on, you can also use your fork to contribute to the main WaterTAP repository. To add your contributions to main, you would submit a pull request, which, after going through a review process, would "pull" your changes into main.
 
 ![Fork Part 1](https://github.com/user-attachments/assets/e8ac9289-9d59-4b47-8a39-b3b5063a3809)
 
