@@ -71,7 +71,7 @@ conda create --yes --name watertap-academy -c conda-forge python=3.11 git
 ```
 
 > [!NOTE]
-> If you encounter a "the term conda is not recognized" error, you must manually add the environment variables by going to Settings → System → About → Advanced System Settings → Environment Variables → System Variables → Path → Edit → New → Add each path → Save, where the paths are` C:\[Location of Miniforge]`, `C:\[Location of Miniforge]\Scripts`, and `C:\[Location of Miniforge]\Library\Bin`
+> If you encounter a "the term conda is not recognized" error, try running `conda init --all` in the terminal.
 
 ![Conda Environment](https://github.com/user-attachments/assets/4b251ecc-596d-4398-8f20-547c2f517c3e)
 
