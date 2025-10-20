@@ -5,7 +5,9 @@ This guide will step through the processes to get started with the WaterTAP Acad
 - **Part 1: Installing VSCode**
     - Installing VSCode
     - Installing VSCode extensions
+
 - **Part 2: Creating a GitHub account**
+
 - **Part 3: Installing Python and WaterTAP**
     - Installing Miniforge
     - Creating a personal copy (fork) of the WaterTAP Academy repo
@@ -15,6 +17,7 @@ This guide will step through the processes to get started with the WaterTAP Acad
     - Cloning the WaterTAP repo
     - Installing WaterTAP dependencies
     - Setting up Jupyter Lab
+
 - **Part 4: Installing the IDAES Flowsheet Processor (Graphical User Interface)**
 
 ## Part 1: Installing VSCode
