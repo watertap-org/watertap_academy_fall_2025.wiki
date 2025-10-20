@@ -69,16 +69,6 @@ conda create --yes --name watertap-academy -c conda-forge python=3.11 git
 
 > [!NOTE]
 > If you encounter a "the term conda is not recognized" error, try running `conda init --all` in the Miniforge terminal. If this does not resolve the issue, open VSCode, press Ctrl + Shift + P, type "Preferences: Open Settings (JSON)" into the command palette at the top of the screen, and then insert the following into the dictionary:
-```{
-    "terminal.integrated.profiles.windows": {
-  "Miniforge": {
-    "path": "C:\\Windows\\System32\\cmd.exe",
-    "args": ["/K", "%USERPROFILE%\\miniforge3\\Scripts\\activate.bat"]
-  }
-},
-    "terminal.integrated.defaultProfile.windows": "Miniforge"
-}```
-
 
 ![Conda Environment](https://github.com/user-attachments/assets/4b251ecc-596d-4398-8f20-547c2f517c3e)
 
