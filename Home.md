@@ -75,6 +75,7 @@ conda create --yes --name watertap-academy -c conda-forge python=3.11 git
 >     "terminal.integrated.profiles.windows": {
 >         "Miniforge": {
 >             "path": "C:\\Windows\\System32\\cmd.exe",
+>             # Assuming Miniforge is installed under your %USERPROFILE% (C:\Users\YourUsername) 
 >             "args": ["/K", "%USERPROFILE%\\miniforge3\\Scripts\\activate.bat"]
 >         }
 >     },
