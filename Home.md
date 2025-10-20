@@ -68,7 +68,7 @@ conda create --yes --name watertap-academy -c conda-forge python=3.11 git
 ```
 
 > [!NOTE]
-> If you encounter a "the term conda is not recognized" error, try running `conda init --all` in the terminal.
+> If you encounter a "the term conda is not recognized" error, try running `conda init --all` in the Miniforge terminal.
 
 ![Conda Environment](https://github.com/user-attachments/assets/4b251ecc-596d-4398-8f20-547c2f517c3e)
 
