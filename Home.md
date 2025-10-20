@@ -8,7 +8,8 @@ This guide will step through the processes to get started with the WaterTAP Acad
 3. Python and WaterTAP installed on your local machine
 
 
-## Installing VSCode
+
+## Part 1: Installing VSCode
 
 VSCode is the free Microsoft integrated development environment (IDE) we will be using for the WaterTAP Academy. In addition to installing the VSCode application, we need to install the Python and GitHub extensions. For an introductory tutorial on VSCode, visit their official [Getting Started](https://code.visualstudio.com/docs/getstarted/getting-started) page.
 
@@ -28,11 +29,11 @@ Click the icon with four squares <img width="55" height="50" alt="Screenshot 202
 
 We will need both the Python and GitHub extensions. Follow the instructions [here](https://code.visualstudio.com/docs/getstarted/extensions) to find and install the Python, GitHub, and Jupyter extensions.
 
-## Creating a personal GitHub account
+## Part 2: Creating a personal GitHub account
 
 While a GitHub account is not necessary to download or use WaterTAP, it is necessary to interact with issues, pull requests, and discussion boards. Visit the [GitHub Getting Started](https://docs.github.com/en/get-started/start-your-journey/creating-an-account-on-github#signing-up-for-a-new-personal-account) page for instructions on how to create an account.
 
-## Installing Python and WaterTAP
+## Part 3: Installing Python and WaterTAP
 
 ### 1. Installing Miniforge
 
@@ -224,3 +225,16 @@ As a way to quickly test if the installation process above was successful, you c
 - If there are no errors, all the cells of the notebooks should be populated with various outputs
 - If there are errors, error messages (typically in red color) will be shown instead
 - To "reset" the notebook to the initial empty state and run it again, select `Kernel > Restart Kernel and Run All Cells` from the menu bar
+
+Part 4: Installing the IDAES Flowsheet Processor (Graphical User Interface)
+
+Users can interact with WaterTAP through two interfaces. The primary method is through our code-based interface, which is built on top of Pyomo and IDAES and utilizes the full capabilities of WaterTAP, but there can be a steep learning curve. Alternatively, users can access our graphical user interface (GUI), which requires pre-built WaterTAP flowsheets and less flexibility, but is much easier to use. This GUI is still in the early stages of its development and currently has the following capabilities:
+
+1.  Simulation and/or optimization of flowsheets built in WaterTAP
+2.  Sensitivity analysis for user-defined and ranges
+3.  Scenario analysis to compare results across various operating conditions
+4.  Basic visualization of simulation outputs.
+
+To access the IDAES Flowsheet Processor, visit the [documentation page](https://prommis.github.io/idaes-flowsheet-processor-ui/docs/Download/watertap) for a one-click native install. Note that there are separate applications for WaterTAP, IDAES, and PrOMMiS flowsheets.
+
+![GUI Install](https://github.com/user-attachments/assets/f9a83036-a767-4a56-a440-1bd1869ab55d)
