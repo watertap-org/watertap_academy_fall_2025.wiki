@@ -1,13 +1,11 @@
 # WaterTAP Academy Installation Guide
 
-This guide will step through the processes to get started with the WaterTAP Academy. Accessing the content for the WaterTAP Academy will require that you have the following:
+This guide will step through the processes to get started with the WaterTAP Academy. Accessing the content for the WaterTAP Academy will require that you have the following: (1) an Integrated Development Environment (IDE) to write and run Python code - we will be using Microsoft's [VSCode](https://code.visualstudio.com/) but other IDEs are available, (2) a GitHub account, and (3) Python and WaterTAP installed on your local machine. Likewise, this installation guide will be broken down into the following parts:
 
-1. An Integrated Development Environment (IDE) to write and run Python code
-- We will be using Microsoft's [VSCode](https://code.visualstudio.com/) but other IDEs are available.
-2. A GitHub account
-3. Python and WaterTAP installed on your local machine
-
-
+- Part 1: Installing VSCode
+- Part 2: Creating a GitHub account
+- Part 3: Installing Python and WaterTAP
+- Part 4: Installing the IDAES Flowsheet Processor (Graphical User Interface)
 
 ## Part 1: Installing VSCode
 
@@ -226,7 +224,7 @@ As a way to quickly test if the installation process above was successful, you c
 - If there are errors, error messages (typically in red color) will be shown instead
 - To "reset" the notebook to the initial empty state and run it again, select `Kernel > Restart Kernel and Run All Cells` from the menu bar
 
-Part 4: Installing the IDAES Flowsheet Processor (Graphical User Interface)
+## Part 4: Installing the IDAES Flowsheet Processor (Graphical User Interface)
 
 Users can interact with WaterTAP through two interfaces. The primary method is through our code-based interface, which is built on top of Pyomo and IDAES and utilizes the full capabilities of WaterTAP, but there can be a steep learning curve. Alternatively, users can access our graphical user interface (GUI), which requires pre-built WaterTAP flowsheets and less flexibility, but is much easier to use. This GUI is still in the early stages of its development and currently has the following capabilities:
 
