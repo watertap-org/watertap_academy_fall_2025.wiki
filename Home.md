@@ -10,7 +10,7 @@ This guide will step through the processes to get started with the WaterTAP Acad
 
 ## Installing VSCode
 
-VSCode is the free Microsoft integrated development environment (IDE) we will be using for the WaterTAP Academy. In addition to installing the VSCode application, we need to install the Python and GitHub extensions.
+VSCode is the free Microsoft integrated development environment (IDE) we will be using for the WaterTAP Academy. In addition to installing the VSCode application, we need to install the Python and GitHub extensions. For an introductory tutorial on VSCode, visit their official [Getting Started}(https://code.visualstudio.com/docs/getstarted/getting-started) page.
 
 ### 1. [Download the VSCode installer](https://code.visualstudio.com/download) for your operating system and install VSCode.
 
