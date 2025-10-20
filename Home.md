@@ -2,11 +2,11 @@
 
 This guide will step through the processes to get started with the WaterTAP Academy. Accessing the content for the WaterTAP Academy will require that you have (1) an Integrated Development Environment (IDE) to write and run Python code - we will be using Microsoft's [VSCode](https://code.visualstudio.com/) but other IDEs are available, (2) a GitHub account, and (3) Python and WaterTAP installed on your local machine. Likewise, this installation guide will be broken down into the following parts:
 
-- Part 1: Installing VSCode
+- **Part 1: Installing VSCode**
     - Installing VSCode
     - Installing VSCode extensions
-- Part 2: Creating a GitHub account
-- Part 3: Installing Python and WaterTAP
+- **Part 2: Creating a GitHub account**
+- **Part 3: Installing Python and WaterTAP**
     - Installing Miniforge
     - Creating a personal copy (fork) of the WaterTAP Academy repo
     - Creating the conda environment
@@ -15,7 +15,7 @@ This guide will step through the processes to get started with the WaterTAP Acad
     - Cloning the WaterTAP repo
     - Installing WaterTAP dependencies
     - Setting up Jupyter Lab
-- Part 4: Installing the IDAES Flowsheet Processor (Graphical User Interface)
+- **Part 4: Installing the IDAES Flowsheet Processor (Graphical User Interface)**
 
 ## Part 1: Installing VSCode
 
