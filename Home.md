@@ -79,6 +79,7 @@ conda create --yes --name watertap-academy -c conda-forge python=3.11 git
     "terminal.integrated.defaultProfile.windows": "Miniforge"
 }```
 
+
 ![Conda Environment](https://github.com/user-attachments/assets/4b251ecc-596d-4398-8f20-547c2f517c3e)
 
 ### 5. Activating the Conda environment
