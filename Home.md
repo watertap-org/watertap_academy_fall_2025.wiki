@@ -38,7 +38,7 @@ Click the icon with four squares <img width="55" height="50" alt="Screenshot 202
 
 ### 3. Install extensions
 
-We will need both the Python and GitHub extensions. Follow the instructions [here](https://code.visualstudio.com/docs/getstarted/extensions) to find and install the Python, GitHub, and Jupyter extensions.
+VSCode extensions are add-ons that allow users to customize their workflow by integrating additional capabilities. Follow the instructions [here](https://code.visualstudio.com/docs/getstarted/extensions) to find and install the Python, GitHub, and Jupyter extensions.
 
 ## Part 2: Creating a personal GitHub account
 
