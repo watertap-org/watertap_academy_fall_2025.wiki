@@ -239,7 +239,7 @@ As a way to quickly test if the installation process above was successful, you c
 
 ## Part 4: Installing the IDAES Flowsheet Processor (Graphical User Interface)
 
-Users can interact with WaterTAP through two interfaces. The primary method is through our code-based interface, which is built on top of Pyomo and IDAES and utilizes the full capabilities of WaterTAP, but there can be a steep learning curve. Alternatively, users can access our graphical user interface (GUI), which requires pre-built WaterTAP flowsheets and less flexibility, but is much easier to use. This GUI is still in the early stages of its development and currently has the following capabilities:
+Users can interact with WaterTAP through two interfaces. The primary method is through our code-based interface, which is built on top of Pyomo and IDAES and utilizes the full capabilities of WaterTAP, but there can be a steep learning curve. Alternatively, users can access our graphical user interface (GUI), which requires pre-built WaterTAP flowsheets and has less flexibility, but is much easier to use. This GUI is still in the early stages of its development and currently has the following capabilities:
 
 1.  Simulation and/or optimization of flowsheets built in WaterTAP
 2.  Sensitivity analysis for user-defined and ranges
