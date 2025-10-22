@@ -142,7 +142,7 @@ git remote -v
 ![Git Remote Add](https://github.com/user-attachments/assets/5fd9ef92-9bc2-4a89-9f08-41ec3be59cca)
 
 > [!NOTE]  
-> If your in the VSCode terminal, typing `code .` while in the watertap_academy_fall_2025 directory will automatically open this folder.
+> If you are in the VSCode terminal, typing `code .` while in the watertap_academy_fall_2025 directory will automatically open this folder.
 
 ### 8. Cloning the WaterTAP repository
 Up to this point, we have set up the WaterTAP Academy repository locally, which will house all of the course material. We will now repeat these steps to set up the WaterTAP repository locally, which will house the core codebase. We'll start by cloning the WaterTAP repository. 
