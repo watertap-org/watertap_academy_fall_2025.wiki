@@ -13,7 +13,6 @@ This guide will step through the processes to get started with the WaterTAP Acad
     - Creating a personal copy (fork) of the WaterTAP Academy repo
     - Creating the conda environment
     - Cloning the WaterTAP Academy repo
-    - Creating a personal copy (fork) of the WaterTAP repo
     - Cloning the WaterTAP repo
     - Installing WaterTAP dependencies
     - Setting up Jupyter Lab
@@ -48,7 +47,7 @@ VSCode extensions are add-ons that allow users to customize their workflow by in
 
 ## Part 2: Creating a personal GitHub account
 
-While a GitHub account is not necessary to download or use WaterTAP, it is necessary to interact with issues, pull requests, and discussion boards. Visit the [GitHub Getting Started](https://docs.github.com/en/get-started/start-your-journey/creating-an-account-on-github#signing-up-for-a-new-personal-account) page for instructions on how to create an account.
+You must create a GitHub account to interact with issues, pull requests, and discussion boards. Visit the [GitHub Getting Started](https://docs.github.com/en/get-started/start-your-journey/creating-an-account-on-github#signing-up-for-a-new-personal-account) page for instructions on how to create an account.
 
 ## Part 3: Installing Python and WaterTAP
 
@@ -132,14 +131,15 @@ git clone https://github.com/watertap-org/watertap_academy_fall_2025
 ![Git Clone](https://github.com/user-attachments/assets/324ff418-3443-418c-9a78-d2d4a3995343)
 
 ### 7. Creating a remote pointing to your fork of the WaterTAP Academy repository
-Navigate to the WaterTAP Academy directory, and create a remote (pointer) to your fork of the WaterTAP Academy repo - make sure to replace "YourGitHubUsername" with your actual GitHub username. As a sanity check, ensure that you see "origin" and "myfork-wta-2025" when running the following cell:
+Navigate to the WaterTAP Academy directory, and create a remote (pointer) to your fork of the WaterTAP Academy repo - make sure to replace "YourGitHubUsername" with your actual GitHub username. We'll also change the remote name pointing to the main WaterTAP academy repo from "origin" to "academy-repo". As a sanity check, ensure that you see "academy-repo" and "myfork-wta-2025" after running the following code:
 
 ```
 cd watertap_academy_fall_2025
-git remote add myfork-wta-2025 https://github.com/YourGitHubUsername/myfork-watertap_academy_fall_2025
+git remote add myfork-academy https://github.com/YourGitHubUsername/myfork-watertap_academy_fall_2025
+git remote rename origin academy-repo
 git remote -v
 ```
-![Git Remote Add](https://github.com/user-attachments/assets/79ec1dad-431d-4783-98e6-e0ee9c2f14f4)
+![Git Remote Add](https://github.com/user-attachments/assets/5fd9ef92-9bc2-4a89-9f08-41ec3be59cca)
 
 ### 8. Forking the WaterTAP repository
 Up to this point, we have set up the WaterTAP Academy repository locally, which will house all of the course material. We will now repeat these steps to set up the WaterTAP repository locally, which will house the core codebase. We'll start by creating a fork of the WaterTAP repository. 
@@ -160,16 +160,16 @@ git clone https://github.com/watertap-org/watertap
 ```
 ![Clone WaterTAP](https://github.com/user-attachments/assets/7723d1db-06c2-493d-9e22-013a1148324c)
 
-### 10. Creating a remote pointing to your fork of WaterTAP
-Navigate to the WaterTAP directory, and create a remote to your fork - remember to "YourGitHubUsername" with your actual GitHub username. As a sanity check, ensure that you see "origin" and "myfork-watertap when running the following cell:
+### 10. Renaming the WaterTAP remote
+Navigate to the WaterTAP directory, and change the name from "origin" to "watertap-repo". As a sanity check, ensure that you see "watertap-repo" when running the following cell:
 
 ```
 cd watertap
-git remote add myfork-watertap https://github.com/YourGitHubUsername/myfork-watertap
+git remote rename origin watertap-repo
 git remote -v
 ```
 
-![Clone WaterTAP Fork](https://github.com/user-attachments/assets/a6393101-2da6-4671-a0f7-b012989467f3)
+![Clone WaterTAP Fork](https://github.com/user-attachments/assets/c77f64ec-af2e-4a19-94ce-e6b5aa94761f)
 
 ### 11. Installing the WaterTAP Python package and dependencies
 
