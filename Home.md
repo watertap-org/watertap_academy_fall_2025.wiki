@@ -131,7 +131,7 @@ git clone https://github.com/watertap-org/watertap_academy_fall_2025
 ![Git Clone](https://github.com/user-attachments/assets/324ff418-3443-418c-9a78-d2d4a3995343)
 
 ### 7. Creating a remote pointing to your fork of the WaterTAP Academy repository
-Navigate to the WaterTAP Academy directory, and create a remote (pointer) to your fork of the WaterTAP Academy repo - make sure to replace "YourGitHubUsername" with your actual GitHub username. You could also simply copy and paste the URL directly from your browser. We'll also change the remote name pointing to the main WaterTAP academy repo from "origin" to "academy-repo". As a sanity check, ensure that you see "academy-repo" and "myfork-wta-2025" after running the following code:
+Navigate to the WaterTAP Academy directory, and create a remote (pointer) to your fork of the WaterTAP Academy repo - make sure to replace "YourGitHubUsername" with your actual GitHub username. You could also simply copy and paste the URL directly from your browser. We'll also change the name of the remote pointing to the main WaterTAP Academy repo from "origin" to "academy-repo". As a sanity check, ensure that you see "academy-repo" and "myfork-academy" after running the following code:
 
 ```
 cd watertap_academy_fall_2025
