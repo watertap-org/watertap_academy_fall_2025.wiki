@@ -141,18 +141,13 @@ git remote -v
 ```
 ![Git Remote Add](https://github.com/user-attachments/assets/5fd9ef92-9bc2-4a89-9f08-41ec3be59cca)
 
-### 8. Forking the WaterTAP repository
-Up to this point, we have set up the WaterTAP Academy repository locally, which will house all of the course material. We will now repeat these steps to set up the WaterTAP repository locally, which will house the core codebase. We'll start by creating a fork of the WaterTAP repository. 
+### 8. Cloning the WaterTAP repository
+Up to this point, we have set up the WaterTAP Academy repository locally, which will house all of the course material. We will now repeat these steps to set up the WaterTAP repository locally, which will house the core codebase. We'll start by cloning the WaterTAP repository. 
 
-Create a personal copy of the [WaterTAP repository](https://github.com/watertap-org/watertap). Once again, rename your fork from "watertap" to "myfork-watertap" to help distinguish it from the main repository.
-
-![Fork WaterTAP](https://github.com/user-attachments/assets/ffdeea22-7f10-418a-8b39-b62569103ee0)
-
-### 9. Cloning the WaterTAP repository locally
 In the terminal, navigate out of the WaterTAP Academy directory and then clone the WaterTAP repository from GitHub.
 
 > [!Note]
-> By default, this clone will create a folder within Users/your_username, so if you want to clone WaterTAP Academy to a different location (such as a folder for WaterTAP Academy), you must navigate to that directory during this step.
+> By default, this clone will create a folder within Users/your_username, so if you want to clone WaterTAP to a different location (such as a folder for WaterTAP Academy), you must navigate to that directory during this step.
 
 ```
 cd ..
@@ -160,7 +155,7 @@ git clone https://github.com/watertap-org/watertap
 ```
 ![Clone WaterTAP](https://github.com/user-attachments/assets/7723d1db-06c2-493d-9e22-013a1148324c)
 
-### 10. Renaming the WaterTAP remote
+### 9. Renaming the WaterTAP remote
 Navigate to the WaterTAP directory, and change the name from "origin" to "watertap-repo". As a sanity check, ensure that you see "watertap-repo" when running the following cell:
 
 ```
@@ -171,7 +166,7 @@ git remote -v
 
 ![Clone WaterTAP Fork](https://github.com/user-attachments/assets/c77f64ec-af2e-4a19-94ce-e6b5aa94761f)
 
-### 11. Installing the WaterTAP Python package and dependencies
+### 10. Installing the WaterTAP Python package and dependencies
 
 Run the following command install WaterTAP plus the dependencies needed to run the Jupyter notebook tutorials:
 
@@ -181,7 +176,7 @@ pip install --editable ".[notebooks]"
 ![Install Dependencies](https://github.com/user-attachments/assets/a4235b56-6acd-4383-a2a2-2781f1e77264)
 
 
-### 12. Installing the IDAES solvers
+### 11. Installing the IDAES solvers
 
 Run the following command to install the IDAES solvers:
 
@@ -191,7 +186,7 @@ idaes get-extensions --verbose
 
 ![Install Solver](https://github.com/user-attachments/assets/a9e0fbd8-e7e2-4d8f-8d1c-160f6248efd3)
 
-### 13. Registering the WaterTAP Conda environment with Jupyter
+### 12. Registering the WaterTAP Conda environment with Jupyter
 
 Run the following command to configure Jupyter to recognize the current WaterTAP environment:
 
@@ -199,7 +194,7 @@ Run the following command to configure Jupyter to recognize the current WaterTAP
 python -m ipykernel install --user --name watertap-academy
 ```
 
-### 14. Setting a password for Jupyter
+### 13. Setting a password for Jupyter
 
 Run the following command to set a password for the Jupyter server:
 
@@ -210,7 +205,7 @@ jupyter server password
 The password doesn't need to be highly secure, since the Jupyter server runs entirely on your local machine, cannot be accessed from the network, and will only be active for the duration of this tutorial.
 
 
-### 15. Starting the Jupyter server
+### 14. Starting the Jupyter server
 
 Run the following command to start the Jupyter server from the current directory, specifying the introductory tutorial as the starting notebook:
     
@@ -222,7 +217,7 @@ jupyter lab tutorials\introduction.ipynb
 
 Depending on your system, a browser window should open up, showing a password prompt. Enter the password chosen in the previous step. After confirming, the Jupyter Lab interface should be shown. Alternatively, Jupyter Lab can be opened inside of VSCode by navigating to the file directory.
 
-### 16. Selecting the WaterTAP kernel to use to run the notebook
+### 15. Selecting the WaterTAP kernel to use to run the notebook
 
 In the "Select Kernel" pop-up menu, select the `watertap-academy` entry (which corresponds to the registration command in Step 8).
 
@@ -231,7 +226,7 @@ In the "Select Kernel" pop-up menu, select the `watertap-academy` entry (which c
 > [!NOTE]
 > You might have to repeat this selection and/or ensure that the `watertap-academy` kernel is being used when launching (opening) other notebooks. The current kernel selection can be seen in the top-right corner of the notebook page.
 
-### 17. Testing the installation
+### 16. Testing the installation
 
 As a way to quickly test if the installation process above was successful, you can run the `introduction.ipynb` notebook automatically (i.e. not interactively). To do so, select `Kernel > Restart Kernel and Run All Cells` from the menu bar.
 
