@@ -62,7 +62,7 @@ Run the downloaded installer to start the guided installation process. When prom
 ![Miniforge Install](https://github.com/user-attachments/assets/f021af65-4cc0-429f-a8a7-b05987dbaca6)
 
 ### 2. Forking the WaterTAP Academy repository
-This creates a copy of the [WaterTAP Academy Repository](https://github.com/watertap-org/watertap_academy_fall_2025) attached to your GitHub account that you can later modify for your own work without affecting the original repository (referred to as "main"). Later on, you can also use your fork to contribute to the main WaterTAP repository. To add your contributions to main, you would submit a pull request, which, after going through a review process, would "pull" your changes into main.
+This creates a copy of the [WaterTAP Academy Repository](https://github.com/watertap-org/watertap_academy_fall_2025) attached to your GitHub account that you can later modify for your own work without affecting the original repository. This may also come in handy later in the course when it comes time to share code for troubleshooting or other collaborative purposes.
 
 ![Fork Part 1](https://github.com/user-attachments/assets/e8ac9289-9d59-4b47-8a39-b3b5063a3809)
 
@@ -131,11 +131,19 @@ git clone https://github.com/watertap-org/watertap_academy_fall_2025
 ![Git Clone](https://github.com/user-attachments/assets/324ff418-3443-418c-9a78-d2d4a3995343)
 
 ### 7. Creating a remote pointing to your fork of the WaterTAP Academy repository
-Navigate to the WaterTAP Academy directory, and create a remote (pointer) to your fork of the WaterTAP Academy repo - make sure to replace "YourGitHubUsername" with your actual GitHub username. You could also simply copy and paste the URL directly from your browser. We'll also change the name of the remote pointing to the main WaterTAP Academy repo from "origin" to "academy-repo". As a sanity check, ensure that you see "academy-repo" and "myfork-academy" after running the following code:
+Navigate to the WaterTAP Academy directory:
 
 ```
 cd watertap_academy_fall_2025
+```
+Create a remote (pointer) to your fork of the WaterTAP Academy repo and make sure to replace "YourGitHubUsername" with your actual GitHub username. Alternatively, copy and paste the URL to your fork directly from your browser: 
+
+```
 git remote add myfork-academy https://github.com/YourGitHubUsername/myfork-watertap_academy_fall_2025
+```
+We'll also change the name of the remote pointing to the main WaterTAP Academy repo from "origin" to "academy-repo". As a sanity check, ensure that you see "academy-repo" and "myfork-academy" after running the following code:
+
+```
 git remote rename origin academy-repo
 git remote -v
 ```
