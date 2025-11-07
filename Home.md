@@ -60,7 +60,7 @@ Miniforge is a tool for managing Python packages and environments. Download Mini
 Run the downloaded installer to start the guided installation process. When prompted to choose options, it is OK to use the default (i.e. already selected) value(s).
 
 > [!NOTE]  
-> Be sure to install for "Just Me (recommended)" as opposed to "All Users (requires admin privileges)". Also take note of where Miniforge is being installed - this may be important for calling conda in step 4. For most users, it will default to a folder named miniforge3 within the C:\Users\YourUsername directory. **If it defaults to C:\Users\YourUsername\AppData\Local, consider moving it to C:\Users\YourUsername to avoid potential issues with the file path length.**
+> Be sure to install for "Just Me (recommended)" as opposed to "All Users (requires admin privileges)". Also take note of where Miniforge is being installed - this may be important for calling conda in step 4. For most users, it will default to a folder named miniforge3 within the C:\Users\YourUsername directory. **If it defaults to C:\Users\YourUsername\AppData\Local, consider reinstalling Miniforge inside C:\Users\YourUsername to avoid potential issues with the file path length.**
   
 ![Miniforge Install](https://github.com/user-attachments/assets/f021af65-4cc0-429f-a8a7-b05987dbaca6)
 
@@ -188,6 +188,9 @@ Run the following command install WaterTAP plus the dependencies needed to run t
 pip install --editable ".[notebooks]"
 ```
 ![Install Dependencies](https://github.com/user-attachments/assets/a4235b56-6acd-4383-a2a2-2781f1e77264)
+
+> [!Note]
+> If you encounter an error stating `Could not install packages due to an OSError: [Errno2] No such file or directory`, your filepath length likely exceeds the max filepath length set by Windows (260 characters). To resolve this issue, consider reinstalling Miniforge into the C:\Users\YourUsername directory, or, if you have admin privileges, you can modify the Windows Registry to enable long paths. Open a Powershell prompt with "Run as Administrator" and run the following command: `Set-ItemProperty -Path "HKLM:System\CurrentControlSet\Control\FileSystem" -Name "LongPathsEnabled" -Value 1`
 
 
 ### 11. Installing the IDAES solvers
