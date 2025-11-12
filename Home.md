@@ -139,7 +139,7 @@ Navigate to the WaterTAP Academy directory:
 ```
 cd watertap_academy_fall_2025
 ```
-Create a remote (pointer) to your fork of the WaterTAP Academy repo and make sure to replace "YourGitHubUsername" with your actual GitHub username. Alternatively, copy and paste the URL to your fork directly from your browser: 
+Create a remote (pointer) to your fork of the WaterTAP Academy repo and **make sure to replace "YourGitHubUsername" with your actual GitHub username**. Alternatively, copy and paste the URL to your fork directly from your browser: 
 
 ```
 git remote add myfork-academy https://github.com/YourGitHubUsername/myfork-watertap_academy_fall_2025
