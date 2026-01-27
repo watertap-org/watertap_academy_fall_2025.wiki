@@ -208,10 +208,11 @@ idaes get-extensions --verbose
 Run the following commands to install Reaktoro, which is a tool that enables detailed chemistry integration.
 
 ```
+pip uninstall -y numpy
+pip install numpy==1.26.4
 conda install -c conda-forge reaktoro=2.12.3 cyipopt=1.4.1
 pip install git+https://github.com/watertap-org/reaktoro-pse.git
-pip uninstall -y numpy pandas
-pip install numpy==1.26.4 pandas==2.1.4
+
 ```
 
 ### 13. Registering the WaterTAP Conda environment with Jupyter
