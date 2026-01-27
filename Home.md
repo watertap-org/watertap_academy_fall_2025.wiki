@@ -212,7 +212,6 @@ pip uninstall -y numpy
 pip install numpy==1.26.4
 conda install -c conda-forge reaktoro=2.12.3 cyipopt=1.4.1
 pip install git+https://github.com/watertap-org/reaktoro-pse.git
-
 ```
 
 ### 13. Registering the WaterTAP Conda environment with Jupyter
