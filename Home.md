@@ -203,7 +203,18 @@ idaes get-extensions --verbose
 
 ![Install Solver](https://github.com/user-attachments/assets/a9e0fbd8-e7e2-4d8f-8d1c-160f6248efd3)
 
-### 12. Registering the WaterTAP Conda environment with Jupyter
+### 12. Installing Reaktoro
+
+Run the following commands to install Reaktoro, which is a tool that enables detailed chemistry integration.
+
+```
+conda install -c conda-forge reaktoro=2.12.3 cyipopt=1.4.1
+pip install git+https://github.com/watertap-org/reaktoro-pse.git
+pip uninstall -y numpy pandas
+pip install numpy==1.26.4 pandas==2.1.4
+```
+
+### 13. Registering the WaterTAP Conda environment with Jupyter
 
 Run the following command to configure Jupyter to recognize the current WaterTAP environment:
 
@@ -211,7 +222,7 @@ Run the following command to configure Jupyter to recognize the current WaterTAP
 python -m ipykernel install --user --name watertap-academy
 ```
 
-### 13. Setting a password for Jupyter
+### 14. Setting a password for Jupyter
 
 Run the following command to set a password for the Jupyter server:
 
@@ -222,7 +233,7 @@ jupyter server password
 The password doesn't need to be highly secure, since the Jupyter server runs entirely on your local machine, cannot be accessed from the network, and will only be active for the duration of this tutorial.
 
 
-### 14. Starting the Jupyter server
+### 15. Starting the Jupyter server
 
 Run the following command to start the Jupyter server from the current directory, specifying the introductory tutorial as the starting notebook:
     
@@ -234,7 +245,7 @@ jupyter lab tutorials\introduction.ipynb
 
 Depending on your system, a browser window should open up, showing a password prompt. Enter the password chosen in the previous step. After confirming, the Jupyter Lab interface should be shown. Alternatively, Jupyter Lab can be opened inside of VSCode by navigating to the file directory.
 
-### 15. Selecting the WaterTAP kernel to use to run the notebook
+### 16. Selecting the WaterTAP kernel to use to run the notebook
 
 In the "Select Kernel" pop-up menu, select the `watertap-academy` entry (which corresponds to the registration command in Step 8).
 
@@ -243,7 +254,7 @@ In the "Select Kernel" pop-up menu, select the `watertap-academy` entry (which c
 > [!NOTE]
 > You might have to repeat this selection and/or ensure that the `watertap-academy` kernel is being used when launching (opening) other notebooks. The current kernel selection can be seen in the top-right corner of the notebook page.
 
-### 16. Testing the installation
+### 17. Testing the installation
 
 As a way to quickly test if the installation process above was successful, you can run the `introduction.ipynb` notebook automatically (i.e. not interactively). To do so, select `Kernel > Restart Kernel and Run All Cells` from the menu bar.
 
