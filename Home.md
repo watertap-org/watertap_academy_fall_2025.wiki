@@ -53,7 +53,7 @@ You must create a GitHub account to interact with issues, pull requests, and dis
 
 ### 1. Installing Miniforge
 
-Miniforge is a tool for managing Python packages and environments. Download Miniforge for your system from this [website](https://conda-forge.org/download/). The "latest" version is recommended. Be sure to take note of where Miniforge is being installed - this may be important for calling conda in step 4. For most users, it will default to a folder named miniforge3 within the C:\Users\YourUsername directory. **If it defaults to C:\Users\YourUsername\AppData\Local, consider moving the installation inside of C:\Users\YourUsername to avoid potential issues with the file path length.**
+Miniforge is a tool for managing Python packages and environments. Download Miniforge for your system from this [website](https://conda-forge.org/download/). The "latest" version is recommended. Be sure to take note of where Miniforge is being installed - this may be important for calling conda in step 4. For most users, it will default to a folder named miniforge3 within the C:\Users\YourUsername directory. **If it defaults to C:\Users\YourUsername\AppData\Local, move the installation inside of C:\Users\YourUsername to avoid potential issues with the file path length.**
 
 ![Miniforge Download](https://github.com/user-attachments/assets/83b467f9-c2d6-499f-97ce-1cf00e31d32e)
 
